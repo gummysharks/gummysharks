@@ -15,19 +15,21 @@
 <p align="center">
   <table>
     <tr>
-    <td colspan="2" align="center" valign="middle">
-      wip
-    </td>
-    <td align="center" valign="middle">
-         wip
-       <br />
-       </td>
+    <th> IM </th>
+      <th>REVAMPING</th>
+      <th>THIS</th>
     </tr>
     <tr>
       <td align="center" valign="middle">
-        wip
+        THIS IS
          <br />
            </td>
+      <td>
+        UNDER
+      </td>
+      <td>
+        MAINTENANCE 
+      </td>
           </tr>
      </table>
   </p>
