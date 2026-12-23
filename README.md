@@ -89,8 +89,11 @@ HI THIS IS GETTING A MAJOR MAKEOVER
       <img src="https://file.garden/aGhejZrEhk3uCjIn/0rsachyq791%20(1).gif" width="140px" alt="ty">
     </td>
   </table>
+    
   <details>
-    <summary>mentioned in:</summary>
-    STILL A WIP ok
+    <summary>♡</summary>
+    　　<a href="https://github.com/pt-hall-of-media"> pt-hall-of-media </a>　　<a href="https://github.com/pt-walk-of-fame"> pt-walk-of-fame</a> 　　
+    <a href="https://github.com/pt-of-awesomeness"> pt-of-awesomeness</a>　　 <a href="https://github.com/folktown"> folktown </a>　　<a href="https://github.com/cosplaytown"> cosplaytown </a>
   </details>
+  
 </div>
