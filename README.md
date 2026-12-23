@@ -74,7 +74,12 @@ HI THIS IS GETTING A MAJOR MAKEOVER
      <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_155355.png" width="150px">
     </td>
   </table>
+  <details>
+    <summary>extra info</summary>
+    hi this is still a wip
+  </details>
 </div>
+
 <div align="left">
   <table>
     <td>
@@ -84,4 +89,8 @@ HI THIS IS GETTING A MAJOR MAKEOVER
       <img src="https://file.garden/aGhejZrEhk3uCjIn/0rsachyq791%20(1).gif" width="140px" alt="ty">
     </td>
   </table>
+  <details>
+    <summary>mentioned in:</summary>
+    STILL A WIP ok
+  </details>
 </div>
