@@ -68,10 +68,10 @@ HI THIS IS GETTING A MAJOR MAKEOVER
 <div align="right">
   <table>
     <td>
-      <img src="https://file.garden/aGhejZrEhk3uCjIn/02yd1lhmp82.gif" width="150px" alt="Byi">
+      <img src="https://file.garden/aGhejZrEhk3uCjIn/02yd1lhmp82.gif" width="100px" alt="Byi">
     </td>
     <td>
-     <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_155355.png" width="100px">
+     <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_155355.png" width="150px">
     </td>
   </table>
 </div>
