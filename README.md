@@ -58,20 +58,28 @@ HI THIS IS GETTING A MAJOR MAKEOVER
       </td>
     </table>
   </div>
+  
+  <p align="center">
+   <sub> <a href="https://moregummysharks.straw.page/"> strawpage </a> 
+     <a href="https://sour-gummysharks.atabook.org/"> ata </a>
+     <a href="https://pronouns.cc/@deepwater-sharks"> my outdated prns.cc </a>
+     <a href="https://colormytree.me/2026/01KB8EAC53SWQTPV9W6M61Q64T"> colour tree^_^ </a> </sub>
+  </p>
+  
 <div align="right">
   <table>
     <td>
       wip
     </td>
     <td>
-     <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_155355.png" width="200px">
+     <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_155355.png" width="150px">
     </td>
   </table>
 </div>
 <div align="left">
   <table>
     <td>
-     <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_161318.png" width="200px">
+     <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_161318.png" width="150px">
     </td>
     <td>
       wip
