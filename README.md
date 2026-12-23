@@ -97,3 +97,7 @@ HI THIS IS GETTING A MAJOR MAKEOVER
   </details>
   
 </div>
+
+<div align="center">
+<img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_175336.png" width="1000px">
+</div>
