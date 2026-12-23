@@ -50,8 +50,9 @@ HI THIS IS GETTING A MAJOR MAKEOVER
       <td>
       </td>
       <td align="center">
-        <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_002630.png" width="150px">
+        <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_002630.png" width="160px">
         / <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_002701.png" width="60px"> or <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_002649.png" width="60px">
+        <br> this is so ASS ohnugod
       </td>
     </table>
   </div>
