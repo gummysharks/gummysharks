@@ -44,7 +44,7 @@ HI THIS IS GETTING A MAJOR MAKEOVER
     <table>
       <td align="center">
         <a href="https://github.com/octavineIIe">
-      <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261222_214632.png" width="250px">
+      <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261222_214632.png" width="280px">
         </a>
       </td>
       <td>
@@ -52,7 +52,7 @@ HI THIS IS GETTING A MAJOR MAKEOVER
       <td align="center">
         <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_002630.png" width="160px">
         / <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_002701.png" width="60px"> or <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_002649.png" width="60px">
-        <br> this is so ASS ohnugod
+        <br> <sub>jade leech and phainon irl <br> 　　genderqueer 　they/ he/ it preference 　　　20/5</sub>
       </td>
     </table>
   </div>
