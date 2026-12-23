@@ -8,7 +8,7 @@ HI THIS IS GETTING A MAJOR MAKEOVER
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Special+Elite&duration=4800&pause=900&color=748EA3&center=true&width=600&lines=so+hungry%2C+so+hungry;tonight+we+will+feast;because+your+heart+belongs+to+me;so+sorry%2C+so+sorry;you+can't+run+away" alt="Typing SVG" /></a>
 
 <div align="center">
-<img src="https://file.garden/aGhejZrEhk3uCjIn/239%20sin%20t%C3%ADtulo2_20261221223357.png" width="600px"/> 
+<img src="https://file.garden/aGhejZrEhk3uCjIn/239%20sin%20t%C3%ADtulo2_20261221223357.png" width="850px"/> 
 </div>
   
 
@@ -25,10 +25,10 @@ HI THIS IS GETTING A MAJOR MAKEOVER
         THIS IS
          <br />
            </td>
-      <td>
+      <td align="center">
         UNDER
       </td>
-      <td>
+      <td align="center">
         MAINTENANCE 
       </td>
           </tr>
@@ -37,10 +37,12 @@ HI THIS IS GETTING A MAJOR MAKEOVER
 
   <div align="center">
     <table>
-      <td>
-      <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261222_214632.png" width="200px">
+      <td align="center">
+      <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261222_214632.png" width="250px">
       </td>
       <td>
+      </td>
+      <td align="center">
         how the FUCK do you make this look pretty 
       </td>
     </table>
