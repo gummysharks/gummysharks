@@ -18,8 +18,8 @@ HI THIS IS GETTING A MAJOR MAKEOVER
   <table>
     <tr>
     <th> ♡ </th>
-      <th><img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261222_225532.png" width="150px"></th>
-      <th><img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261222_225414.png" width="150px"></th>
+      <th><img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261222_225532.png" width="150px" alt="lio"></th>
+      <th><img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261222_225414.png" width="150px" alt="mayuu"></th>
     </tr>
     <tr>
       <td align="center" valign="middle">
@@ -27,10 +27,14 @@ HI THIS IS GETTING A MAJOR MAKEOVER
          <br />
            </td>
       <td align="center">
-        <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261222_225652.png" width="200px">
+        <a href="https://github.com/undeadlost">
+        <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261222_225652.png" width="200px" alt="chenya">
+        </a>
       </td>
       <td align="center">
-        <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261222_225432.png" width="200px">
+        <a href="https://github.com/SodanGum">
+        <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261222_225432.png" width="200px" alt="sebek">
+        </a>
       </td>
           </tr>
      </table>
@@ -39,7 +43,9 @@ HI THIS IS GETTING A MAJOR MAKEOVER
   <div align="center">
     <table>
       <td align="center">
+        <a href="https://github.com/octavineIIe">
       <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261222_214632.png" width="250px">
+        </a>
       </td>
       <td>
       </td>
