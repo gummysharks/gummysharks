@@ -14,11 +14,12 @@ HI THIS IS GETTING A MAJOR MAKEOVER
 
 <div align="center">
 <p align="center">
+  i love my trio dearly
   <table>
     <tr>
-    <th> <img src="" width="100px"> </th>
-      <th><img src="" width="100px"></th>
-      <th><img src="" width="100px"></th>
+    <th> ♡ </th>
+      <th><img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261222_225532.png" width="150px"></th>
+      <th><img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261222_225414.png" width="150px"></th>
     </tr>
     <tr>
       <td align="center" valign="middle">
