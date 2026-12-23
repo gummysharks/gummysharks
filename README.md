@@ -34,3 +34,14 @@ HI THIS IS GETTING A MAJOR MAKEOVER
           </tr>
      </table>
   </p>
+
+  <div align="center">
+    <table>
+      <td>
+      <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261222_214632.png" width="200px">
+      </td>
+      <td>
+        how the FUCK do you make this look pretty 
+      </td>
+    </table>
+  </div>
