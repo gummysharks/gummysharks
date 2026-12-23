@@ -58,3 +58,13 @@ HI THIS IS GETTING A MAJOR MAKEOVER
       </td>
     </table>
   </div>
+<div align="right">
+  <table>
+    <td>
+     <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_155355.png" width="100px">
+    </td>
+  </table>
+</div>
+<p>
+  wip
+</p>
