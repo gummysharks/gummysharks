@@ -52,7 +52,7 @@ HI THIS IS GETTING A MAJOR MAKEOVER
       <td>
       </td>
       <td align="center">
-        <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_002630.png" width="160px">
+        <img src="https://file.garden/aGhejZrEhk3uCjIn/ezgif-143fbe13d43d2db8.gif" width="155px" alt="shark">
         / <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_002701.png" width="60px"> or <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_002649.png" width="60px">
         <br> <sub>jade leech and phainon irl <br> 　　genderqueer 　they/ he/ it preference 　　　20/5</sub>
       </td>
