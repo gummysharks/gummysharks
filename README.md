@@ -10,11 +10,11 @@ HI THIS IS GETTING A MAJOR MAKEOVER
 <div align="center">
 <img src="https://file.garden/aGhejZrEhk3uCjIn/239%20sin%20t%C3%ADtulo2_20261221223357.png" width="850px"/> 
 </div>
-  
+  <br>
 
 <div align="center">
 <p align="center">
-  i love my trio dearly
+  <strong>i love my trio dearly</strong>
   <table>
     <tr>
     <th> ♡ </th>
