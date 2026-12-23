@@ -39,8 +39,10 @@ HI THIS IS GETTING A MAJOR MAKEOVER
           </tr>
      </table>
   </p>
-<br>
   <div align="center">
+<img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_010437.png" width="900px">
+  </div>
+    <div align="center">
     <table>
       <td align="center">
         <a href="https://github.com/octavineIIe">
