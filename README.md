@@ -61,10 +61,20 @@ HI THIS IS GETTING A MAJOR MAKEOVER
 <div align="right">
   <table>
     <td>
+      wip
+    </td>
+    <td>
      <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_155355.png" width="100px">
     </td>
   </table>
 </div>
-<p>
-  wip
-</p>
+<div align="left">
+  <table>
+    <td>
+     <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_161318.png" width="100px">
+    </td>
+    <td>
+      wip
+    </td>
+  </table>
+</div>
