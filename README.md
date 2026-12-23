@@ -39,7 +39,7 @@ HI THIS IS GETTING A MAJOR MAKEOVER
           </tr>
      </table>
   </p>
-
+<br>
   <div align="center">
     <table>
       <td align="center">
@@ -50,7 +50,7 @@ HI THIS IS GETTING A MAJOR MAKEOVER
       <td>
       </td>
       <td align="center">
-        how the FUCK do you make this look pretty 
+        <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_002630.png" width="100px">, <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_002701.png" width="50px"> or <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_002649.png" width="50px">
       </td>
     </table>
   </div>
