@@ -68,7 +68,7 @@ HI THIS IS GETTING A MAJOR MAKEOVER
 <div align="right">
   <table>
     <td>
-      wip
+      <img src="https://file.garden/aGhejZrEhk3uCjIn/02yd1lhmp82.gif" width="150px" alt="Byi">
     </td>
     <td>
      <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_155355.png" width="150px">
@@ -81,7 +81,7 @@ HI THIS IS GETTING A MAJOR MAKEOVER
      <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_161318.png" width="150px">
     </td>
     <td>
-      wip
+      <img src="https://file.garden/aGhejZrEhk3uCjIn/0rsachyq791%20(1).gif" width="100px" alt="ty">
     </td>
   </table>
 </div>
