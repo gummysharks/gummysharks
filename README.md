@@ -3,7 +3,7 @@ HI THIS IS GETTING A MAJOR MAKEOVER
   <img alt="this is a wip" src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261222_204936.png" width="1000px" height="500px"/>
 </div>
   <div align="center">
-    <img src="https://hits.sh/github.com/gummysharks.svg?style=flat-plastic&label=0_o&extraCount=7891&color=DB4031&labelColor=000000">
+    <img src="https://hits.sh/github.com/gummysharks.svg?style=flat-plastic&label=0_o&extraCount=7891&color=BDD4EF&labelColor=000000">
     
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Special+Elite&pause=1000&color=FF1B00&center=true&width=500&lines=let's+dance+all+night!!!+%3E_%3C;dance+alone+in+this+corpse+party+2nite+O_o" alt="Typing SVG" /></a>
 <p align=center>
