@@ -64,14 +64,14 @@ HI THIS IS GETTING A MAJOR MAKEOVER
       wip
     </td>
     <td>
-     <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_155355.png" width="100px">
+     <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_155355.png" width="200px">
     </td>
   </table>
 </div>
 <div align="left">
   <table>
     <td>
-     <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_161318.png" width="100px">
+     <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_161318.png" width="200px">
     </td>
     <td>
       wip
