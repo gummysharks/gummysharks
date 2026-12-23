@@ -71,17 +71,17 @@ HI THIS IS GETTING A MAJOR MAKEOVER
       <img src="https://file.garden/aGhejZrEhk3uCjIn/02yd1lhmp82.gif" width="150px" alt="Byi">
     </td>
     <td>
-     <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_155355.png" width="150px">
+     <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_155355.png" width="100px">
     </td>
   </table>
 </div>
 <div align="left">
   <table>
     <td>
-     <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_161318.png" width="150px">
+     <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261223_161318.png" width="140px">
     </td>
     <td>
-      <img src="https://file.garden/aGhejZrEhk3uCjIn/0rsachyq791%20(1).gif" width="100px" alt="ty">
+      <img src="https://file.garden/aGhejZrEhk3uCjIn/0rsachyq791%20(1).gif" width="140px" alt="ty">
     </td>
   </table>
 </div>
