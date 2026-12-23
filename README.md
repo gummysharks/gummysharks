@@ -16,20 +16,20 @@ HI THIS IS GETTING A MAJOR MAKEOVER
 <p align="center">
   <table>
     <tr>
-    <th> IM </th>
-      <th>REVAMPING</th>
-      <th>THIS</th>
+    <th> <img src="" width="100px"> </th>
+      <th><img src="" width="100px"></th>
+      <th><img src="" width="100px"></th>
     </tr>
     <tr>
       <td align="center" valign="middle">
-        THIS IS
+        <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261222_235944.png" width="200px">
          <br />
            </td>
       <td align="center">
-        UNDER
+        <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261222_225652.png" width="200px">
       </td>
       <td align="center">
-        MAINTENANCE 
+        <img src="https://file.garden/aGhejZrEhk3uCjIn/IMG_20261222_225432.png" width="200px">
       </td>
           </tr>
      </table>
