@@ -58,14 +58,13 @@ HI THIS IS GETTING A MAJOR MAKEOVER
       </td>
     </table>
   </div>
+
+<br>
+<div align="center">
   
-  <p align="center">
-   <sub> <a href="https://moregummysharks.straw.page/"> strawpage </a> 
-     <a href="https://sour-gummysharks.atabook.org/"> ata </a>
-     <a href="https://pronouns.cc/@deepwater-sharks"> my outdated prns.cc </a>
-     <a href="https://colormytree.me/2026/01KB8EAC53SWQTPV9W6M61Q64T"> colour tree^_^ </a> </sub>
-  </p>
-  
+  <sub> [straw](https://moregummysharks.straw.page/)　 [ata](https://sour-gummysharks.atabook.org/)　 [my outdated prns.cc](https://pronouns.cc/@deepwater-sharks)　[COLOUR MY TREE^_^](https://colormytree.me/2026/01KB8EAC53SWQTPV9W6M61Q64T)</sub>
+</div>
+  <br>
 <div align="right">
   <table>
     <td>
